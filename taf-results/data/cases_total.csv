@@ -1,0 +1,197 @@
+"Country","Population","Cases","Continent","Rate","Doubling"
+"Afghanistan",38928341,209451,"Asia",0.54,626
+"Albania",2877800,334457,"Europe",11.62,531
+"Algeria",43851043,271496,"Africa",0.62,628
+"Andorra",77265,47890,"Europe",61.98,431
+"Angola",32866268,105288,"Africa",0.32,536
+"Antigua and Barbuda",97928,9106,"N America",9.3,428
+"Argentina",45195777,10044957,"S America",22.23,578
+"Armenia",2963234,447308,"Europe",15.1,635
+"Australia",25459700,11399460,"Oceania",44.77,320
+"Austria",9006400,5961143,"Europe",66.19,365
+"Azerbaijan",10139175,828825,"Europe",8.17,558
+"Bahamas",393248,37491,"N America",9.53,550
+"Bahrain",1701583,710693,"Asia",41.77,405
+"Bangladesh",164689383,2037871,"Asia",1.24,607
+"Barbados",287371,106798,"N America",37.16,384
+"Belarus",9449321,994037,"Europe",10.52,547
+"Belgium",11492641,4739365,"Europe",41.24,420
+"Belize",397621,70757,"N America",17.8,427
+"Benin",12123198,27999,"Africa",0.23,555
+"Bhutan",771612,62627,"Asia",8.12,341
+"Bolivia",11673029,1194277,"S America",10.23,434
+"Bosnia and Herzegovina",3280815,401729,"Europe",12.24,669
+"Botswana",2351625,329758,"Africa",14.02,543
+"Brazil",212559409,37076053,"S America",17.44,618
+"Brunei",437483,279661,"Asia",63.92,328
+"Bulgaria",6948445,1297523,"Europe",18.67,484
+"Burkina Faso",20903278,22056,"Africa",0.11,764
+"Burma",54409794,633950,"Asia",1.17,582
+"Burundi",11890781,53631,"Africa",0.45,437
+"Cabo Verde",555988,63244,"Africa",11.38,634
+"Cambodia",16718971,138719,"Asia",0.83,597
+"Cameroon",26545864,124392,"Africa",0.47,692
+"Canada",38246108,4617095,"N America",12.07,431
+"Central African Republic",4829764,15368,"Africa",0.32,577
+"Chad",16425859,7679,"Africa",0.05,747
+"Chile",19116209,5192286,"S America",27.16,390
+"China",1411778724,4903524,"Asia",0.35,195
+"Colombia",50882884,6359093,"S America",12.5,658
+"Comoros",869595,9008,"Africa",1.04,464
+"Congo (Brazzaville)",5518092,25087,"Africa",0.45,619
+"Congo (Kinshasa)",89561404,95749,"Africa",0.11,593
+"Costa Rica",5094114,1209725,"N America",23.75,420
+"Cote d'Ivoire",26378275,88263,"Africa",0.33,707
+"Croatia",4105268,1269326,"Europe",30.92,458
+"Cuba",11326616,1112643,"N America",9.82,567
+"Cyprus",1207361,650685,"Europe",53.89,373
+"Czechia",10708982,4618256,"Europe",43.13,455
+"Denmark",5837213,3451036,"Europe",59.12,404
+"Djibouti",988002,15690,"Africa",1.59,709
+"Dominica",71991,15760,"N America",21.89,418
+"Dominican Republic",10847904,660790,"N America",6.09,611
+"Ecuador",17643060,1057121,"S America",5.99,462
+"Egypt",102334403,515759,"Africa",0.5,652
+"El Salvador",6486201,201785,"N America",3.11,536
+"Equatorial Guinea",1402985,17229,"Africa",1.23,643
+"Eritrea",3546427,10189,"Africa",0.29,632
+"Estonia",1326539,615433,"Europe",46.39,407
+"Eswatini",1160164,74267,"Africa",6.4,570
+"Ethiopia",114963583,500116,"Africa",0.44,685
+"Fiji",896444,68898,"Oceania",7.69,582
+"Finland",5540718,1463644,"Europe",26.42,364
+"France",65249843,39866718,"Europe",61.1,401
+"Gabon",2225728,48981,"Africa",2.2,644
+"Gambia",2416664,12598,"Africa",0.52,606
+"Georgia",3989175,1827537,"Europe",45.81,443
+"Germany",83155031,38249060,"Europe",46,352
+"Ghana",31072945,171229,"Africa",0.55,734
+"Greece",10423056,5548487,"Europe",53.23,356
+"Grenada",112519,19680,"N America",17.49,416
+"Guatemala",17915567,1238247,"N America",6.91,461
+"Guinea",13132792,38267,"Africa",0.29,715
+"Guinea-Bissau",1967998,8960,"Africa",0.46,586
+"Guyana",786559,73075,"S America",9.29,483
+"Haiti",11402533,34202,"N America",0.3,632
+"Holy See",809,29,"Europe",3.58,879
+"Honduras",9904608,472250,"N America",4.77,651
+"Hungary",9660350,2196804,"Europe",22.74,465
+"Iceland",341250,209137,"Europe",61.29,382
+"India",1380004385,44690738,"Asia",3.24,670
+"Indonesia",273523621,6738225,"Asia",2.46,588
+"Iran",83992953,7572311,"Asia",9.02,590
+"Iraq",40222503,2465545,"Asia",6.13,640
+"Ireland",4937796,1704502,"Europe",34.52,430
+"Israel",8655541,4803824,"Asia",55.5,410
+"Italy",60461828,25603510,"Europe",42.35,374
+"Jamaica",2961161,154416,"N America",5.21,541
+"Japan",126476458,33320438,"Asia",26.35,203
+"Jordan",10203140,1746997,"Asia",17.12,489
+"Kazakhstan",18776707,1498668,"Europe",7.98,572
+"Kenya",53771300,342937,"Africa",0.64,645
+"Kiribati",117606,5014,"Oceania",4.26,390
+"Korea, North",25778815,1,"Asia",0,300
+"Korea, South",51269183,30615522,"Asia",59.72,335
+"Kosovo",1810366,273312,"Europe",15.1,561
+"Kuwait",4270563,663860,"Asia",15.55,632
+"Kyrgyzstan",6524191,206708,"Asia",3.17,652
+"Laos",7275556,218023,"Asia",3,435
+"Latvia",1886202,976255,"Europe",51.76,393
+"Lebanon",6825442,1232828,"Asia",18.06,539
+"Lesotho",2142252,34790,"Africa",1.62,525
+"Liberia",5057677,8090,"Africa",0.16,617
+"Libya",6871287,507187,"Africa",7.38,585
+"Liechtenstein",38137,21432,"Europe",56.2,388
+"Lithuania",2722291,1307448,"Europe",48.03,407
+"Luxembourg",625976,317367,"Europe",50.7,402
+"Madagascar",27691019,67889,"Africa",0.25,687
+"Malawi",19129955,88707,"Africa",0.46,598
+"Malaysia",32365998,5044718,"Asia",15.59,485
+"Maldives",540542,185738,"Asia",34.36,454
+"Mali",20250834,33062,"Africa",0.16,484
+"Malta",441539,117610,"Europe",26.64,427
+"Marshall Islands",58413,15649,"Oceania",26.79,204
+"Mauritania",4649660,63668,"Africa",1.37,564
+"Mauritius",1271767,296042,"Africa",23.28,383
+"Mexico",127792286,7483444,"N America",5.86,512
+"Micronesia",113815,23948,"Oceania",21.04,158
+"Moldova",4027690,611140,"Europe",15.17,517
+"Monaco",39244,16121,"Europe",41.08,406
+"Mongolia",3278292,1007900,"Asia",30.74,507
+"Montenegro",628062,288808,"Europe",45.98,494
+"Morocco",36910558,1272490,"Africa",3.45,584
+"Mozambique",31255435,233214,"Africa",0.75,589
+"Namibia",2540916,171156,"Africa",6.74,620
+"Nauru",10834,5247,"Oceania",48.43,255
+"Nepal",29136808,1001154,"Asia",3.44,657
+"Netherlands",17134873,8712835,"Europe",50.85,405
+"New Zealand",4822233,2236114,"Oceania",46.37,291
+"Nicaragua",6624554,15655,"N America",0.24,583
+"Niger",24206636,9508,"Africa",0.04,733
+"Nigeria",206139587,266598,"Africa",0.13,766
+"North Macedonia",2083380,346852,"Europe",16.65,560
+"Norway",5421242,1479506,"Europe",27.29,405
+"Oman",5106622,399449,"Asia",7.82,670
+"Pakistan",220892331,1577411,"Asia",0.71,686
+"Palau",18008,5991,"Oceania",33.27,393
+"Panama",4314768,1031731,"N America",23.91,427
+"Papua New Guinea",8947027,46825,"Oceania",0.52,513
+"Paraguay",7132530,808401,"S America",11.33,629
+"Peru",32971846,4487553,"S America",13.61,458
+"Philippines",109581085,4077452,"Asia",3.72,553
+"Poland",37846605,6444960,"Europe",17.03,479
+"Portugal",10196707,5570473,"Europe",54.63,400
+"Qatar",2881060,495090,"Asia",17.18,440
+"Romania",19237682,3346046,"Europe",17.39,492
+"Russia",145934460,22075858,"Europe",15.13,409
+"Rwanda",12952209,133194,"Africa",1.03,591
+"Saint Kitts and Nevis",53192,6597,"N America",12.4,430
+"Saint Lucia",183629,30004,"N America",16.34,424
+"Saint Vincent and the Grenadines",110947,9589,"N America",8.64,504
+"Samoa",196130,16607,"Oceania",8.47,318
+"San Marino",33938,23616,"Europe",69.59,408
+"Sao Tome and Principe",219161,6281,"Africa",2.87,534
+"Saudi Arabia",34813867,830127,"Asia",2.38,681
+"Senegal",16743930,88926,"Africa",0.53,610
+"Serbia",8737370,2500142,"Europe",28.61,467
+"Seychelles",98340,50665,"Africa",51.52,430
+"Sierra Leone",7976985,7760,"Africa",0.1,744
+"Singapore",5850343,2235294,"Asia",38.21,339
+"Slovakia",5434712,2667551,"Europe",49.08,443
+"Slovenia",2078932,1331707,"Europe",64.06,406
+"Solomon Islands",652858,24575,"Oceania",3.76,330
+"Somalia",15893219,27324,"Africa",0.17,684
+"South Africa",59308690,4067067,"Africa",6.86,615
+"South Sudan",11193729,18368,"Africa",0.16,729
+"Spain",46754783,13770429,"Europe",29.45,429
+"Sri Lanka",21413250,672039,"Asia",3.14,576
+"Sudan",43849269,63829,"Africa",0.15,695
+"Suriname",586634,82467,"S America",14.06,527
+"Sweden",10099270,2699339,"Europe",26.73,430
+"Switzerland",8654618,4413911,"Europe",51,403
+"Syria",17500657,57467,"Asia",0.33,549
+"Taiwan*",23816775,9970937,"Asia",41.87,203
+"Tajikistan",9537642,17786,"Asia",0.19,911
+"Tanzania",59734213,42906,"Africa",0.07,533
+"Thailand",69799978,4728182,"Asia",6.77,412
+"Timor-Leste",1318442,23419,"Asia",1.78,577
+"Togo",8278737,39396,"Africa",0.48,564
+"Tonga",105697,16810,"Oceania",15.9,333
+"Trinidad and Tobago",1399491,189918,"N America",13.57,428
+"Tunisia",11818618,1151126,"Africa",9.74,590
+"Turkey",84339067,17042722,"Europe",20.21,476
+"Tuvalu",11792,2805,"Oceania",23.79,114
+"Uganda",45741000,170544,"Africa",0.37,610
+"Ukraine",43733759,5711929,"Europe",13.06,503
+"United Arab Emirates",9890400,1053213,"Asia",10.65,675
+"United Kingdom",67886004,24658705,"Europe",36.32,437
+"Uruguay",3473727,1034303,"S America",29.78,417
+"US",329466283,103802702,"N America",31.51,441
+"Uzbekistan",33469199,251247,"Asia",0.75,591
+"Vanuatu",292680,12014,"Oceania",4.1,329
+"Venezuela",28435943,552162,"S America",1.94,615
+"Vietnam",97338583,11526994,"Asia",11.84,363
+"West Bank and Gaza",5101416,703228,"Asia",13.78,552
+"Yemen",29825968,11945,"Asia",0.04,687
+"Zambia",18383956,343135,"Africa",1.87,609
+"Zimbabwe",14862927,264276,"Africa",1.78,512
