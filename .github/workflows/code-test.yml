@@ -1,0 +1,76 @@
+name: Run QC and TAF
+
+on:
+  workflow_dispatch:
+
+jobs:
+  run-taf:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Run QC validation
+        run: |
+          docker run --rm \
+            -v "$GITHUB_WORKSPACE:/repo" \
+            -v "$GITHUB_STEP_SUMMARY:$GITHUB_STEP_SUMMARY" \
+            -e GITHUB_STEP_SUMMARY=/repo/qc-summary.md \
+            ghcr.io/ices-tools-prod/taf-qc-validator:6addcf32e560135da5dbd62e9aba1556f7dfffb6 \
+            /repo
+
+      - name: Run TAF pipeline
+        run: |
+          docker run --rm \
+            -v "$GITHUB_WORKSPACE:/repo" \
+            -v "$GITHUB_STEP_SUMMARY:$GITHUB_STEP_SUMMARY" \
+            -e GITHUB_REPOSITORY="$GITHUB_REPOSITORY" \
+            -e GITHUB_SHA="$GITHUB_SHA" \
+            -e GITHUB_RUN_ID="$GITHUB_RUN_ID" \
+            -e GITHUB_STEP_SUMMARY=/repo/summary.md \
+            ghcr.io/ices-tools-prod/taf-docker-runner:latest /repo
+
+      - name: Publish summaries
+        if: always()
+        run: |
+          if [[ -f qc-summary.md ]]; then
+            echo "# QC Validation" >> "$GITHUB_STEP_SUMMARY"
+            cat qc-summary.md >> "$GITHUB_STEP_SUMMARY"
+            echo "" >> "$GITHUB_STEP_SUMMARY"
+            rm -f qc-summary.md
+          fi
+
+          if [[ -f summary.md ]]; then
+            echo "# TAF Runner" >> "$GITHUB_STEP_SUMMARY"
+            cat summary.md >> "$GITHUB_STEP_SUMMARY"
+            rm -f summary.md
+          fi
+
+      - name: Commit and push results
+        if: always()
+        env:
+          PUSH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git switch -C taf-docker-results
+          git add -A
+
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+            exit 0
+          fi
+
+          git commit -m "Publish TAF Docker results for run $GITHUB_RUN_ID"
+
+          GIT_CONFIG_COUNT=1 \
+          GIT_CONFIG_KEY_0=http.https://github.com/.extraheader \
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$PUSH_TOKEN" | base64 -w0)" \
+          git push --force origin HEAD:taf-docker-results
